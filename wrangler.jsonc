@@ -1,0 +1,24 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "unimetype-x402-devnet",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-10-08",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "observability": { "enabled": true, "head_sampling_rate": 1 },
+  "secrets": { "required": ["RUNPOD_API"] },
+  "vars": {
+    "SOLANA_NETWORK": "solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1",
+    "SOLANA_PAY_TO": "REPLACE_WITH_YOUR_SOLANA_ADDRESS",
+    "DEVNET_BUYER": "",
+    "FACILITATOR_URL": "https://x402.org/facilitator",
+    "PRICE_MICRO_USDC": "50000",
+    "RUNPOD_ENDPOINT_ID": "yourendpointid"
+  },
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "unimetype-x402",
+    "database_id": "00000000-0000-0000-0000-000000000000",
+    "migrations_dir": "migrations"
+  }]
+}

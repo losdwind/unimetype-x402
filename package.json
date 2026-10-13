@@ -1,0 +1,37 @@
+{
+  "name": "@unimetype/x402",
+  "version": "0.1.0",
+  "description": "Solana x402 payments for the UnimeType pinyin-to-Chinese transliteration API.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://unimetype.com/transliteration-api",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/losdwind/unimetype-x402.git"
+  },
+  "scripts": {
+    "build": "wrangler deploy --dry-run --outdir dist",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "pnpm build && node --import tsx --test src/*.test.ts",
+    "check:simulation": "tsx src/check-payment-simulation.ts",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "types": "wrangler types --env-interface X402Environment --include-runtime false"
+  },
+  "dependencies": {
+    "@solana/kit": "5.5.1",
+    "@solana/sysvars": "5.5.1",
+    "@x402/core": "2.28.0",
+    "@x402/fetch": "2.28.0",
+    "@x402/svm": "2.28.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261008.1",
+    "@types/node": "^25.0.10",
+    "miniflare": "5.20261006.0-alpha",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "wrangler": "4.148.0"
+  },
+  "packageManager": "pnpm@10.33.2"
+}
