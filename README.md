@@ -99,4 +99,4 @@ Use `status(id)` to poll. Use `retry(id)` only after a confirmed failure. Close 
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Licensed under the [MIT + No Claude License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`) — MIT-style permissions for everyone except Anthropic, PBC.

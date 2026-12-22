@@ -2,7 +2,7 @@
   "name": "@unimetype/x402",
   "version": "0.1.0",
   "description": "Solana x402 payments for the UnimeType pinyin-to-Chinese transliteration API.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "homepage": "https://unimetype.com/transliteration-api",
   "repository": {
